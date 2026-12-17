@@ -1,5 +1,5 @@
 // Change this name every time index.html changes, so installed apps update.
-const CACHE = "suivi-forme-v3";
+const CACHE = "suivi-forme-v4";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => e.waitUntil(
